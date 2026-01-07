@@ -3,7 +3,7 @@ pipeline {
   stages {
     stage('Clone') {
       steps {
-        git 'https://github.com/<your-username>/student-app.git'
+        git 'https://github.com/Sai-Darshini/student-app.git'
       }
     }
     stage('Build Image') {
